@@ -1,0 +1,21 @@
+#footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#LogoFooter {
+    display: flex;
+    height: 100px;
+}
+
+#links a {
+    display: flex;
+    text-align: end;
+    flex-direction: column;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+}
